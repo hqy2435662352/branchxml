@@ -2,7 +2,7 @@
 
 BranchXML 是一款适用于 Linux 的树形 XML 编辑器。左边展开节点，右边直接改值。只改一个属性，保存时就只动那一处，文件其余部分的缩进、引号和换行都原样保留。
 
-**[下载 v0.1.0 安装包（.deb）](https://github.com/hqy2435662352/branchxml/releases/download/v0.1.0/branchxml_0.1.0_all.deb)** · [使用指南](docs/guide.zh-CN.md) · [English](README.md)
+**[下载 v0.2.0 安装包（.deb）](https://github.com/hqy2435662352/branchxml/releases/download/v0.2.0/branchxml_0.2.0_all.deb)** · [使用指南](docs/guide.zh-CN.md) · [English](README.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/tree-editing.png">
@@ -23,11 +23,11 @@ BranchXML 是一款适用于 Linux 的树形 XML 编辑器。左边展开节点�
 下载上方的 `.deb`，在下载目录运行
 
 ```sh
-sudo apt install ./branchxml_0.1.0_all.deb
+sudo apt install ./branchxml_0.2.0_all.deb
 ```
 
 在应用菜单中打开 **BranchXML**，也可以用 `branchxml settings.xml` 直接打开文件。
 
-同一个安装包已在 Ubuntu **24.04 LTS** 和 **26.04 LTS** 的 **amd64**、**arm64** 上实测。[查看 ARM64 的安装、启动和 XML 读写测试](https://github.com/hqy2435662352/branchxml/actions/runs/45737846031)
+这个安装包可用于 **amd64** 和 **arm64**，对应架构的 GTK 库由 Ubuntu 提供。[查看已发布安装包的 Ubuntu ARM64 验证记录](https://github.com/hqy2435662352/branchxml/actions/workflows/release-arm64.yml)
 
 [从源码运行及 Ubuntu 依赖](docs/guide.zh-CN.md#从源码运行) · [发布版本和校验文件](https://github.com/hqy2435662352/branchxml/releases/latest) · [MIT 许可证](LICENSE)

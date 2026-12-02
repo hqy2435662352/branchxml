@@ -40,7 +40,7 @@ def main():
     archive = f"branchxml-{VERSION}.tar.gz"
     deb = f"branchxml_{VERSION}_all.deb"
     # A fixed release epoch produces identical binaries from checkouts and tarballs.
-    epoch = int(os.environ.get("SOURCE_DATE_EPOCH", "1795651200"))  # 0.1.0 release date in UTC
+    epoch = int(os.environ.get("SOURCE_DATE_EPOCH", "1796169600"))  # 0.2.0 release date in UTC
     with TemporaryDirectory(dir=out) as temp:
         stage = Path(temp)
         image = stage / "package"

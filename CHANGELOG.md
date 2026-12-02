@@ -1,5 +1,11 @@
 # BranchXML releases
 
+## 0.2.0
+
+- Follow the system appearance or choose a light or dark theme under View. BranchXML remembers the choice.
+- Trace parent and child nodes with branch lines. Expandable rows share one warm tint, including when folded. Right-click a node to expand or collapse its entire subtree.
+- Hold Ctrl and scroll to adjust the font size in the tree and XML source. Keyboard shortcuts and the View menu provide the same controls. BranchXML remembers the size across sessions.
+
 ## 0.1.0
 
 BranchXML opens local XML documents in a two-column GTK 4 editor on Ubuntu. A new document starts with a root element. The application menu, file manager and `branchxml FILE` command open the same editor.

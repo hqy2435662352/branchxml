@@ -2,7 +2,7 @@
 
 BranchXML is a tree-based XML editor for Linux. Expand a node on the left and edit its values on the right. Change one attribute value and the rest of the file keeps its original indentation, quotes, and line endings.
 
-**[Download v0.1.0 (.deb)](https://github.com/hqy2435662352/branchxml/releases/download/v0.1.0/branchxml_0.1.0_all.deb)** · [User guide](docs/guide.md) · [简体中文](README.zh-CN.md)
+**[Download v0.2.0 (.deb)](https://github.com/hqy2435662352/branchxml/releases/download/v0.2.0/branchxml_0.2.0_all.deb)** · [User guide](docs/guide.md) · [简体中文](README.zh-CN.md)
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/tree-editing-en.png">
@@ -23,11 +23,11 @@ Development preview · [Try the edit with the sample recipe](docs/guide.md#try-a
 Download the `.deb` above and run this in your downloads folder.
 
 ```sh
-sudo apt install ./branchxml_0.1.0_all.deb
+sudo apt install ./branchxml_0.2.0_all.deb
 ```
 
 Open **BranchXML** from the applications menu, or run `branchxml settings.xml` to open a file.
 
-The same package has been tested on Ubuntu **24.04 LTS** and **26.04 LTS** on both **amd64** and **arm64**. [ARM64 install, launch, open, and save checks](https://github.com/hqy2435662352/branchxml/actions/runs/45737846031)
+The package is architecture-independent. Ubuntu provides the native GTK libraries for **amd64** and **arm64**. [Published package checks on Ubuntu ARM64](https://github.com/hqy2435662352/branchxml/actions/workflows/release-arm64.yml)
 
 [Run from source and Ubuntu dependencies](docs/guide.md#run-from-source) · [Releases and checksums](https://github.com/hqy2435662352/branchxml/releases/latest) · [MIT license](LICENSE)
