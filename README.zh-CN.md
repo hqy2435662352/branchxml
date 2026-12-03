@@ -1,15 +1,16 @@
 # <img src="prototypes/gtk/icons/hicolor/512x512/apps/io.github.hqy2435662352.BranchXML.png" width="42" height="42" alt=""> BranchXML
 
-BranchXML 是一款适用于 Linux 的树形 XML 编辑器。左边展开节点，右边直接改值。只改一个属性，保存时就只动那一处，文件其余部分的缩进、引号和换行都原样保留。
+BranchXML 是 Linux 上的 XML 阅读器和编辑器。左边的树可以逐层展开，右边可以直接改值。选中一个节点，就能跳到它在 XML 源码中的位置。修改单个属性时，文件原有的缩进、引号和换行都会保留。
 
 **[下载 v0.2.0 安装包（.deb）](https://github.com/hqy2435662352/branchxml/releases/download/v0.2.0/branchxml_0.2.0_all.deb)** · [使用指南](docs/guide.zh-CN.md) · [English](README.md)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/tree-editing.png">
-  <img src="docs/screenshots/edit-recipe-zh-CN.gif" alt="鼠标点中第二个步骤的泡茶时长。把 5 改为 8，按 Tab 进入下一项，再点「视图 → 查看未保存的改动」，就能看到只有时长这一行变了。">
-</picture>
+**50 秒产品演示**
 
-开发版演示 · [用示例配方跟着改一次](docs/guide.zh-CN.md#试一次只改一个值)
+https://github.com/user-attachments/assets/5f6689ae-e25c-4cfc-8e25-cfa9743ebed1
+
+在 GNOME Loupe 的应用元数据里展开、收起整棵子树，找到一张截图对应的 XML 源码，再给它新增 `caption` 说明。最后从右键菜单删除截图分支，按 **Ctrl+Z** 恢复图片和说明。
+
+[用随附的示例文件试着改一个值](docs/guide.zh-CN.md#试一次只改一个值)
 
 ## 用它读写 XML
 

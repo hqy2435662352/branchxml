@@ -1,15 +1,16 @@
 # <img src="prototypes/gtk/icons/hicolor/512x512/apps/io.github.hqy2435662352.BranchXML.png" width="42" height="42" alt=""> BranchXML
 
-BranchXML is a tree-based XML editor for Linux. Expand a node on the left and edit its values on the right. Change one attribute value and the rest of the file keeps its original indentation, quotes, and line endings.
+BranchXML is an XML reader and editor for Linux. Expand a branch to see its children, jump from a selected node to its XML source, and edit values in the right-hand column. Changing one attribute preserves the surrounding indentation, quotes, and line endings.
 
 **[Download v0.2.0 (.deb)](https://github.com/hqy2435662352/branchxml/releases/download/v0.2.0/branchxml_0.2.0_all.deb)** · [User guide](docs/guide.md) · [简体中文](README.zh-CN.md)
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/tree-editing-en.png">
-  <img src="docs/screenshots/edit-recipe-en.gif" alt="The pointer clicks the second step’s steeping time. After editing 5 to 8 and pressing Tab, the user clicks View → Changes Since Save to see the one-line diff.">
-</picture>
+**Product tour** · 50 seconds · Chinese interface and on-screen text
 
-Development preview · [Try the edit with the sample recipe](docs/guide.md#try-a-one-value-edit)
+https://github.com/user-attachments/assets/5f6689ae-e25c-4cfc-8e25-cfa9743ebed1
+
+Follow a screenshot in GNOME Loupe’s app metadata. Expand and collapse subtrees, jump to the image’s XML source, and add a `caption` element. Then delete the screenshot branch from the context menu and press **Ctrl+Z** to restore both the image and its caption.
+
+[Try a one-value edit with the bundled sample](docs/guide.md#try-a-one-value-edit)
 
 ## Working with XML
 
