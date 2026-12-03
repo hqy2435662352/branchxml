@@ -4,9 +4,9 @@ BranchXML is an XML reader and editor for Linux. Expand a branch to see its chil
 
 **[Download v0.2.0 (.deb)](https://github.com/hqy2435662352/branchxml/releases/download/v0.2.0/branchxml_0.2.0_all.deb)** · [User guide](docs/guide.md) · [简体中文](README.zh-CN.md)
 
-**Product tour** · 50 seconds · Chinese interface and on-screen text
+**Product tour** · 50 seconds
 
-https://github.com/user-attachments/assets/5f6689ae-e25c-4cfc-8e25-cfa9743ebed1
+https://github.com/user-attachments/assets/b449dcd0-83b7-43d4-9aeb-08b143850dc6
 
 Follow a screenshot in GNOME Loupe’s app metadata. Expand and collapse subtrees, jump to the image’s XML source, and add a `caption` element. Then delete the screenshot branch from the context menu and press **Ctrl+Z** to restore both the image and its caption.
 
